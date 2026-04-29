@@ -4,7 +4,7 @@ import bcrypt
 
 app = Flask(__name__)
 app.secret_key = "secret123"
-# test
+
 # -----------------------------
 # Database Connection
 # -----------------------------
